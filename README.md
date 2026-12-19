@@ -6,10 +6,11 @@ You play the new junior AI developer at radicality.ai (a fictional company). You
 
 The game started as interview preparation. Every decision teaches a term or an idea, wrong answers explain why they are wrong, and some mistakes only come back to bite several acts later.
 
-## How to play
+## Play
 
-1. Download `epoch-fail.html`.
-2. Open it in a web browser. That one file is the whole game.
+**[Play it in your browser](https://edwardravn.github.io/epoch-fail/)**
+
+Or download `epoch-fail.html` and open it in a web browser. That one file is the whole game.
 
 - It works offline. The game makes no network requests, and nothing is sent anywhere.
 - Your best scores and the cards you miss are saved in that browser's local storage only.
@@ -24,6 +25,15 @@ The game started as interview preparation. Every decision teaches a term or an i
 - **A "How it works" explanation after every verdict.**
 - **A glossary of 249 terms and 127 flashcards,** with a review deck for the ones you miss.
 - **Practice mode** for drilling a single act with no risk of being fired.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `epoch-fail.html` | The game. One self-contained file with no outside resources. |
+| `index.html` | The start page for GitHub Pages, with a link to the game. |
+| `title.png`, `social.png` | The title scene, used on the start page and as the preview image when the link is shared. |
+| `.nojekyll` | Tells GitHub Pages to publish the files as they are. |
 
 ## How current it is
 
